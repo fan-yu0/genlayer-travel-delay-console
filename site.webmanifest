@@ -1,0 +1,15 @@
+{
+  "name": "Travel Delay Claim Console",
+  "short_name": "Flight Claims",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#132a3a",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
