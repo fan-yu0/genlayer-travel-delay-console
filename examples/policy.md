@@ -1,4 +1,4 @@
-# Parametric Flight Delay Policy — `policy-v1`
+# Parametric Flight Delay Policy — `policy-v2`
 
 **Insured itinerary:** Flight `AB123`, scheduled for 2026-12-20.
 

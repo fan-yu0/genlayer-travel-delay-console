@@ -2,7 +2,7 @@ import type { ClaimForm, PolicyForm } from './types'
 
 export const CONTRACT_ADDRESS =
   import.meta.env.VITE_CONTRACT_ADDRESS ||
-  '0x0000000000000000000000000000000000000000'
+  '0xE2D82c8Ed6ff9c8765f278F5f0F1e2Bb9050c19E'
 export const GENLAYER_RPC_URL =
   import.meta.env.VITE_GENLAYER_RPC_URL || 'https://studio.genlayer.com/api'
 export const EXPLORER_URL = 'https://explorer-studio.genlayer.com'
@@ -11,8 +11,8 @@ export const SOURCE_URL =
   'https://github.com/Fan-Yu0/genlayer-travel-delay-console'
 export const CONTRACT_SOURCE_URL =
   SOURCE_URL + '/blob/main/contracts/travel_delay_claim_adjudicator.py'
-export const SAMPLE_POLICY_ID = 'policy-v1'
-export const SAMPLE_CLAIM_ID = 'claim-v1'
+export const SAMPLE_POLICY_ID = 'policy-v2'
+export const SAMPLE_CLAIM_ID = 'claim-v2'
 export const SAMPLE_POLICY_URL =
   'https://raw.githubusercontent.com/Fan-Yu0/genlayer-travel-delay-console/main/examples/policy.md'
 export const SAMPLE_EVIDENCE_URL =
@@ -27,7 +27,7 @@ export const NEW_POLICY: PolicyForm = {
   flightCode: 'AB123',
   scheduledDate: '2026-12-20',
   policyUrl: SAMPLE_POLICY_URL,
-  requiredMask: '31',
+  requiredMask: '26',
   claimDeadline: '2026-12-31',
   maxPayout: '1000000',
 }

@@ -2,6 +2,8 @@
 
 A complete GenLayer application for parametric flight-delay coverage.
 
+**Live app:** https://fan-yu0.github.io/genlayer-travel-delay-console/
+
 The console registers an insured flight, public policy terms, required
 coverage criteria, a claim deadline, and a maximum payout. A claimant files
 public flight-status evidence. Anyone can run adjudication: GenLayer
@@ -11,6 +13,8 @@ code calculates the payout.
 
 ## Contract
 
+- StudioNet contract:
+  [`0xE2D82c8Ed6ff9c8765f278F5f0F1e2Bb9050c19E`](https://explorer-studio.genlayer.com/address/0xE2D82c8Ed6ff9c8765f278F5f0F1e2Bb9050c19E)
 - Contract source:
   [`contracts/travel_delay_claim_adjudicator.py`](./contracts/travel_delay_claim_adjudicator.py)
 - Direct-mode tests: [`tests/direct`](./tests/direct)
@@ -18,8 +22,8 @@ code calculates the payout.
 - Sample flight evidence:
   [`examples/flight-evidence.md`](./examples/flight-evidence.md)
 
-The deployed StudioNet address and sample transaction hashes are recorded in
-[`evidence/live.json`](./evidence/live.json) and in the final submission notes.
+Deployment transactions, sample hashes, and live reads are recorded in
+[`evidence/live.json`](./evidence/live.json).
 
 ## Coverage policy
 
@@ -128,6 +132,20 @@ npm run deploy
 ```
 
 Optional environment overrides are documented in `.env.example`.
+
+## Live deployment
+
+| Field | Value |
+| --- | --- |
+| Network | GenLayer StudioNet |
+| Contract | `0xE2D82c8Ed6ff9c8765f278F5f0F1e2Bb9050c19E` |
+| Deploy transaction | `0x8e570275989a87a976712e160f5b2e4b16e75de1a5d8cefa4a0113881f5ff53d` |
+| Sample policy | `policy-v2` |
+| Sample claim | `claim-v2` |
+| Register policy tx | `0x1f2b74aa585f4c3140831a325939f50b77805cb49dc487a0bd5b6500e68098d4` |
+| File claim tx | `0xadaacd8368bbd2c2f9e7dc693a0f228e471fc1dc4fec17ba81b912114586ff1a` |
+| Assess claim tx | `0x9321f17c012bc7e1bd142b7e0827513a8ae1f5c10c90a2b82e4b3f9d47c8defd` |
+| Live result | `APPROVED`, `present_mask = 26`, `missing_mask = 0`, severity `delay_12h_plus`, `payout_bps = 10000`, `payout_amount = 1000000`, `is_claim_approved = true` |
 
 ## Contract tests
 

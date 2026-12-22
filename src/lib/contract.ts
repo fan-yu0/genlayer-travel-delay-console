@@ -172,7 +172,7 @@ async function submitTransaction(
   })
   const feeEstimate = await client.estimateTransactionFees({
     leaderTimeunitsAllocation: 500n,
-    validatorTimeunitsAllocation: 1000n,
+    validatorTimeunitsAllocation: 600n,
   })
   onPhase('signing', 'Confirm the transaction in your wallet.')
   const hash = await client.writeContract({

@@ -1,0 +1,59 @@
+{
+  "source_version": "travel-delay-claim-v1",
+  "network": "GenLayer StudioNet",
+  "deployer": "0x342f984B1bd2583d09a1a6bD9fD4E5e5Eaa43374",
+  "contract": "0xE2D82c8Ed6ff9c8765f278F5f0F1e2Bb9050c19E",
+  "deploy_tx": "0x8e570275989a87a976712e160f5b2e4b16e75de1a5d8cefa4a0113881f5ff53d",
+  "sample": {
+    "policy_id": "policy-v2",
+    "claim_id": "claim-v2",
+    "filed_on": "2026-12-22",
+    "policy_url": "https://raw.githubusercontent.com/Fan-Yu0/genlayer-travel-delay-console/main/examples/policy.md",
+    "evidence_url": "https://raw.githubusercontent.com/Fan-Yu0/genlayer-travel-delay-console/main/examples/flight-evidence.md",
+    "register_tx": "0x1f2b74aa585f4c3140831a325939f50b77805cb49dc487a0bd5b6500e68098d4",
+    "file_tx": "0xadaacd8368bbd2c2f9e7dc693a0f228e471fc1dc4fec17ba81b912114586ff1a",
+    "assess_tx": "0x9321f17c012bc7e1bd142b7e0827513a8ae1f5c10c90a2b82e4b3f9d47c8defd"
+  },
+  "policy": {
+    "claim_deadline": "2026-12-31",
+    "flight_code": "AB123",
+    "holder": "0x342f984B1bd2583d09a1a6bD9fD4E5e5Eaa43374",
+    "max_payout": 1000000,
+    "policy_id": "policy-v2",
+    "policy_url": "https://raw.githubusercontent.com/Fan-Yu0/genlayer-travel-delay-console/main/examples/policy.md",
+    "required": [
+      "delay_6h",
+      "covered_reason",
+      "proof_matches_policy"
+    ],
+    "required_mask": 26,
+    "round": 1,
+    "scheduled_date": "2026-12-20",
+    "state": 1
+  },
+  "claim": {
+    "claim_id": "claim-v2",
+    "claimant": "0x342f984B1bd2583d09a1a6bD9fD4E5e5Eaa43374",
+    "consistency": "consistent",
+    "decision": 1,
+    "evidence_url": "https://raw.githubusercontent.com/Fan-Yu0/genlayer-travel-delay-console/main/examples/flight-evidence.md",
+    "filed_on": "2026-12-22",
+    "missing": [],
+    "missing_mask": 0,
+    "payout_bps": 10000,
+    "policy_id": "policy-v2",
+    "present": [
+      "delay_6h",
+      "covered_reason",
+      "proof_matches_policy"
+    ],
+    "present_mask": 26,
+    "reasoning": "all required coverage criteria evidenced; Evidence matches insured flight AB123 and scheduled date 2026-12-20. It proves arrival delay of 13 hours (>=6h, severity 3) and a covered airline crew scheduling disruption with no weather exclusion. No evidence supports cancellation or missed connection.",
+    "round": 1,
+    "severity": 3,
+    "severity_label": "delay_12h_plus",
+    "state": 1
+  },
+  "payout_amount": "1000000",
+  "is_claim_approved": true
+}
